@@ -24,4 +24,20 @@ Ik ben begonnen met het maken van een LoFi schets.
 | *Navigatie met dropdown* |
 
 
+***
+
+## HiFi
+Vervolgens heb ik HiFi schetsen gemaakt van de LoFi schetsen. Ik heb dit gedaan voor desktop en mobile.
+
+### Landing page
+| <img src="https://user-images.githubusercontent.com/43402897/204148492-ab26bea2-e42d-47e3-a4df-0dd13455a455.png" width="400"> | <img src="https://user-images.githubusercontent.com/43402897/204148500-260ae544-f93f-4501-92ef-9456b8ab6ee9.png" width="400"> |
+|:--:|:--:|
+| *Landing page desktop* | *Landing page mobile* |
+
+***
+
 ### Checklist page
+| <img src="https://user-images.githubusercontent.com/43402897/204148556-7e0625f5-7bc0-4464-9326-df35a6fdd5e7.png" width="400"> | <img src="https://user-images.githubusercontent.com/43402897/204148584-0c043d16-3e7b-4c81-b3c0-9602107f6410.png" width="400"> |
+|:--:|:--:|
+| *Checklist page desktop* | *Checklist page mobile* |
+
